@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Emotion Detector",
+  "description": "Real-time facial emotion detection using the webcam and Gemini 2.5 Flash. Identifies emotions like happy, sad, fear, neutral, and more.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
